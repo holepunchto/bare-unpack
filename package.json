@@ -21,7 +21,8 @@
   },
   "files": [
     "index.js",
-    "bin.js"
+    "bin.js",
+    "lib"
   ],
   "scripts": {
     "format": "prettier --write . && lunte --fix",
@@ -44,8 +45,7 @@
     "bare-bundle": "^1.12.0",
     "bare-fs": "^4.2.3",
     "bare-path": "^3.0.0",
-    "paparam": "^1.8.5",
-    "promaphore": "^1.0.0"
+    "paparam": "^1.8.5"
   },
   "devDependencies": {
     "brittle": "^3.1.1",

@@ -1,5 +1,5 @@
-const Semaphore = require('promaphore')
 const Bundle = require('bare-bundle')
+const Semaphore = require('./lib/semaphore')
 
 module.exports = async function unpack(bundle, opts, writeFile) {
   if (typeof opts === 'function') {
